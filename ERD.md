@@ -1,2 +1,2 @@
-# ERD
+## ERD
 Placeholder for the ERD
