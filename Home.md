@@ -6,5 +6,5 @@ and a desktop application. The system will allow for multiple roles including ad
 
 ## Links
 * [ERD](https://github.com/Sharkhon/Capstone-2019/wiki/ERD)
-* Put User stories link here
-* Put detailed features link here
+* [User Stories](https://github.com/Sharkhon/Capstone-2019/wiki/User-Stories)
+* [Features](https://github.com/Sharkhon/Capstone-2019/wiki/Features)
