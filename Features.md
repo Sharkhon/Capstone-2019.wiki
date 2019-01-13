@@ -1,4 +1,4 @@
-## Features
+## Features of end product
 ### User Roles
 * Admin
 * Department
