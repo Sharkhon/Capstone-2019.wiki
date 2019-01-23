@@ -1,1 +1,6 @@
 * [Home](https://github.com/Sharkhon/Capstone-2019/wiki)
+* [ERD](https://github.com/Sharkhon/Capstone-2019/wiki/ERD)
+* [Features](https://github.com/Sharkhon/Capstone-2019/wiki/Features)
+* [Technical Documentation](https://github.com/Sharkhon/Capstone-2019/wiki/Technical-Documentation)
+* [User Documentation](https://github.com/Sharkhon/Capstone-2019/wiki/User-Documentation)
+* [User Stories](https://github.com/Sharkhon/Capstone-2019/wiki/User-Stories)
