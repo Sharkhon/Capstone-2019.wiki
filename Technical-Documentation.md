@@ -6,3 +6,4 @@ To run either project right click it in the Visual Studio soultion explorer afte
 
 ## Backlog
 * [Sprint 1](https://github.com/Sharkhon/Capstone-2019/wiki/Sprint-1-Backlog)
+* [Sprint 2](https://github.com/Sharkhon/Capstone-2019/wiki/Sprint-2-Backlog)
