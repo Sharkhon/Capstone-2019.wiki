@@ -18,13 +18,13 @@
 ### Teachers
 * Create/edit/delete lecture
 * Create/edit/delete assignment
-* Create/edit/delete grade item
+* Create/edit/delete grade item - Web client completed.
 * Create/edit/delete quiz
-* Grade assignment/quiz
-* View/Edit grades
-* Setup course rubric
+* Grade assignment/quiz - Web client completed.
+* View/Edit grades - Web client completed.
+* Setup course rubric - Web client completed.
 ### Students
-* Browse courses
+* Browse courses - Web client completed.
 * Identify courses relevant to degree program
 * Identify courses available to Register for (based on course pre-reqs)
 * Register for course
@@ -34,6 +34,6 @@
 * View assignment
 * Submit assignment
 * Take quiz
-* View grades
+* View grades - Web client completed.
 * View Degree Progress
 
