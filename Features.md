@@ -18,10 +18,10 @@
 ### Teachers
 * Create/edit/delete lecture
 * Create/edit/delete assignment
-* Create/edit/delete grade item - Web client completed.
+* Create/edit/delete grade item - Web/Desktop client completed. 
 * Create/edit/delete quiz
-* Grade assignment/quiz - Web client completed.
-* View/Edit grades - Web client completed.
+* Grade assignment/quiz - Web/Desktop client completed.
+* View/Edit grades - Web/Desktop client completed.
 * Setup course rubric - Web client completed.
 ### Students
 * Browse courses - Web client completed.
