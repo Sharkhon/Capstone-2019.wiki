@@ -22,7 +22,7 @@
 * Create/edit/delete quiz
 * Grade assignment/quiz - Web/Desktop client completed.
 * View/Edit grades - Web/Desktop client completed.
-* Setup course rubric - Web client completed.
+* Setup course rubric - Web/Desktop client completed.
 ### Students
 * Browse courses - Web client completed.
 * Identify courses relevant to degree program
